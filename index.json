@@ -7,6 +7,77 @@
     "size": 6851838,
     "sha256": "a48bddad46d04bb8c35e8cb9d97e09a77917a59ce8fea0e55dd603dc3a109b8e"
   },
-  "engines": [],
-  "tools": []
+  "engines": [
+    {
+      "version": "0.9.54",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit/releases/download/v0.9.54/mealkit-engine-0.9.54-linux-x64.zip",
+      "size": 69518781,
+      "sha256": "09fff2bb4b5e1e28b2041920b794a29b24776a27f2ecaf2105966e463765e8b6"
+    }
+  ],
+  "tools": [
+    {
+      "version": "0.5.1",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MkAudio/releases/download/v0.5.1/mealkit-tool-MkAudio-0.5.1-linux-x64.zip",
+      "size": 6816138,
+      "sha256": "9ac69c415f5ab76d5ef4d73a8ce760e167a88a2ea2f207e753f6987444a170c5",
+      "name": "MkAudio",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MkFx/releases/download/v0.1.0/mealkit-tool-MkFx-0.1.0-linux-x64.zip",
+      "size": 6428764,
+      "sha256": "69335468b274ee8f874c55e48eb446b473789cb8626a1725c19a4d1d776827bb",
+      "name": "MkFx",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ],
+      "summary": "Particle effects (assets/effects/*.fx)",
+      "icon": "effects"
+    },
+    {
+      "version": "0.2.0",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MkQA/releases/download/v0.2.0/mealkit-tool-MkQA-0.2.0-linux-x64.zip",
+      "size": 6379541,
+      "sha256": "f622b2c320ef0e913084f616d599abddfd04bc7f4f50ea633ddccfe8454ddcf5",
+      "name": "MkQA",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ]
+    },
+    {
+      "version": "0.18.0",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MkRender/releases/download/v0.18.0/mealkit-tool-MkRender-0.18.0-linux-x64.zip",
+      "size": 8000424,
+      "sha256": "85c7ab74fd050b2b2860b464d4e99bbbaf48db6bf7c116fbd981af8b5a85241e",
+      "name": "MkRender",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ]
+    },
+    {
+      "version": "0.21.1",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MkUI/releases/download/v0.21.1/mealkit-tool-MkUI-0.21.1-linux-x64.zip",
+      "size": 6876239,
+      "sha256": "fb4f7f71d68b8ae4792ef6f56a45bb95b11dc27092e28ced0aa039af9dde93b7",
+      "name": "MkUI",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ]
+    }
+  ]
 }
