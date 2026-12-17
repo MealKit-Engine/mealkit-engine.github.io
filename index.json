@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "manager": {
+    "version": "0.6.1",
+    "platform": "linux-x64",
+    "url": "https://github.com/MealKit-Engine/MealKit-Manager/releases/download/v0.6.1/mealkit-manager-0.6.1-linux-x64.zip",
+    "size": 6851838,
+    "sha256": "a48bddad46d04bb8c35e8cb9d97e09a77917a59ce8fea0e55dd603dc3a109b8e"
+  },
+  "engines": [],
+  "tools": []
+}
