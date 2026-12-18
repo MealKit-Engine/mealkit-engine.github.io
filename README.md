@@ -4,7 +4,7 @@
 
 ## 데이터
 
-Manager가 읽는 것과 같은 **스위트 릴리스 인덱스**(`MealKit/tools/release_index.ps1`, format 1)를 읽습니다. 따로 관리할 목록이 없습니다.
+Manager가 읽는 것과 같은 **스위트 릴리스 인덱스**(`MealKit/tools/release_index.ps1`, format 1; `index.json` in this repository is a copy of it)를 읽습니다. 따로 관리할 목록이 없습니다.
 
 - `config.js`의 `indexUrl` (기본 `index.json`, 페이지 옆). 다른 곳의 https URL이면 CORS가 허용돼야 합니다 (GitHub Pages / raw는 허용).
 - 각 항목의 `platform`: `windows-x64`, `windows-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-universal`, `macos-x64`. 없으면 `windows-x64`.
