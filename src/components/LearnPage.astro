@@ -1,0 +1,14 @@
+---
+import Layout from '~/layouts/Layout.astro';
+import Intro from '~/components/widgets/Intro.astro';
+import Viewer from '~/components/widgets/Viewer.astro';
+import { text } from '~/i18n.js';
+
+const { lang } = Astro.props;
+const t = text[lang].learn;
+---
+
+<Layout lang={lang} title={t.title} description={t.description} page="learn/">
+  <Intro lang={lang} />
+  <Viewer lang={lang} />
+</Layout>

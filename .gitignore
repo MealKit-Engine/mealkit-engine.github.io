@@ -1,1 +1,3 @@
-index.sample.json
+node_modules
+dist/
+.astro/

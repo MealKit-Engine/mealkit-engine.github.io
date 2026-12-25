@@ -1,0 +1,21 @@
+{
+  "name": "mealkit-site",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@iconify-json/tabler": "1.2.54",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.4.13",
+    "astro-icon": "1.2.0",
+    "tailwindcss": "4.3.5"
+  },
+  "overrides": {
+    "vite": "8.3.8"
+  }
+}

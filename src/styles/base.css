@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* Neutrals follow the suite's blue-gray scale (engine docs/TOOL_DESIGN.md 3.1), the accent is the logo's orange. */
+@theme {
+  --color-bg: #101214; --color-surface: #1a1d20; --color-sunken: #0b0d0e; --color-fg: #eff2f6; --color-muted: #a9b0bb; --color-line: #2c3035;
+  --color-link: #ffb04d; --color-accent: #f57c00; --color-accent-hover: #ff8f1f; --color-ink: #1f1308;
+  --font-sans: 'Pretendard Variable', Pretendard, system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+@layer base {
+  /* Every size on the site is in rem, so this one number scales all of it */
+  html { font-size: 100%; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; color-scheme: dark; }
+  @media (min-width: 1536px) { html { font-size: 125%; } }
+  body { background: var(--color-bg); color: var(--color-fg); line-height: 1.5; }
+  h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; line-height: 1.15; }
+  :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+  :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 3px; }
+  button, summary { cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .75rem 1.5rem; border-radius: .5rem; border: 1px solid #3a3f46; background: var(--color-surface); color: var(--color-fg); font-size: 1rem; font-weight: 600; line-height: 1.375; text-align: center; }
+  .btn:hover { border-color: var(--color-muted); }
+  .btn.primary { background: var(--color-accent); border-color: transparent; color: var(--color-ink); }
+  .btn.primary:hover { background: var(--color-accent-hover); }
+}

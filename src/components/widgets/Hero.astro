@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import match from '~/assets/images/match.webp';
+import { text } from '~/i18n.js';
+import { download, learn } from '~/data.js';
+
+const { lang } = Astro.props;
+const { hero: t, nav } = text[lang];
+---
+
+<section class="px-4 pt-12 pb-20 text-center md:pt-20 md:pb-24">
+  <h1 class="text-4xl leading-[1.1] font-extrabold tracking-tight md:text-6xl md:leading-none [:lang(ko)>&]:leading-[1.2]">{t.h1.map((line) => <span class="block">{line}</span>)}</h1>
+  <p class="mx-auto mt-6 max-w-[34rem] text-lg text-balance text-muted"><b class="font-semibold text-link">{t.lead[0]}</b>{t.lead[1]}</p>
+  <div class="mt-10 flex justify-center gap-4 max-sm:[&>*]:flex-1">
+    <a href={download(lang)} class="btn primary"><Icon name="tabler:download" class="size-5" />{nav.download}</a>
+    <a href={learn(lang)} class="btn">{nav.learn}</a>
+  </div>
+  <p class="mt-4 text-sm text-muted">{t.note}</p>
+  <Image src={match} alt={t.alt} widths={[700, 1060, 1700, 2120]} sizes="(min-width: 1536px) 1060px, (min-width: 880px) 848px, 100vw" quality={80} loading="eager" fetchpriority="high" class="mx-auto mt-16 aspect-video w-full max-w-[53rem] rounded-xl object-cover object-[60%_60%] md:mt-20" />
+</section>

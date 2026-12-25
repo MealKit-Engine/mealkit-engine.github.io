@@ -1,25 +1,35 @@
-# MealKit 다운로드 사이트
+# MealKit site
 
-정적 사이트(빌드 없음). 방문자의 OS(Windows · Linux · macOS)를 감지해 맞는 빌드를 먼저 보여 주고, 위쪽 탭으로 다른 OS를 고를 수 있습니다 (`#os=linux` 처럼 링크도 가능).
+The source of [mealkit-engine.github.io](https://mealkit-engine.github.io/): a static site made with [Astro](https://astro.build/) and Tailwind CSS, in English (`/`) and Korean (`/ko/`).
 
-## 데이터
+## Work on it
 
-Manager가 읽는 것과 같은 **스위트 릴리스 인덱스**(`MealKit/tools/release_index.ps1`, format 1; `index.json` in this repository is a copy of it)를 읽습니다. 따로 관리할 목록이 없습니다.
-
-- `config.js`의 `indexUrl` (기본 `index.json`, 페이지 옆). 다른 곳의 https URL이면 CORS가 허용돼야 합니다 (GitHub Pages / raw는 허용).
-- 각 항목의 `platform`: `windows-x64`, `windows-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-universal`, `macos-x64`. 없으면 `windows-x64`.
-- macOS 항목이 생기면 별도 수정 없이 macOS 탭에 나타납니다. 그 전까지는 "준비 중 + 소스에서 빌드"를 보여 줍니다.
-- 인덱스가 없으면 "아직 공개된 빌드가 없습니다" 안내를 띄웁니다.
-
-## 미리 보기
-
-```bash
-python3 -m http.server 8080
 ```
-`http://localhost:8080/?index=index.sample.json` — 가짜 샘플 데이터로 화면을 확인합니다 (`?index=`는 상대 경로만 받음). 샘플 파일은 git에 올리지 않습니다 (`.gitignore`).
+npm ci --ignore-scripts
+npm run dev      # http://localhost:4321
+npm run build    # writes dist/
+```
 
-## 배포
+On Linux with this folder on an NTFS drive, run `sh setup.sh` instead of `npm ci` (the reason is in the script), and again after a package change.
 
-GitHub Pages: 저장소 `MealKit-Engine/mealkit-engine.github.io`의 `main` 브랜치 루트 → https://mealkit-engine.github.io/ . push하면 바로 반영됩니다.
+| Path | What |
+|---|---|
+| `src/i18n.js` | All page text and the list of languages |
+| `src/data.js` | Links |
+| `src/components/` | The pages (`HomePage`, `LearnPage`, `DownloadPage`); their sections are in `widgets/` |
+| `src/styles/base.css` | Colors and sizes. Everything is in rem, so `html { font-size }` scales the whole site |
+| `src/assets/images/` | Pictures from the engine's and the tools' `--capture`. Keep local paths and user names out of them |
 
-릴리스할 때 `release_index.ps1`로 만든 `index.json`을 이 저장소 루트에 커밋하거나, `config.js`의 `indexUrl`을 인덱스 위치로 바꿉니다.
+A new language needs an entry in `languages` and `text` (`src/i18n.js`), its pages under `src/pages/<language>/`, and its place in `src/data.js`, `src/layouts/Layout.astro` and `astro.config.mjs`.
+
+The frame time on the Learn more page was measured with the sandbox sample (Linux, 2026-12-25). Measure it again with `sandbox --benchmark` after a large renderer or physics change.
+
+## Download page
+
+`src/scripts/download.js` reads the release index that MealKit Manager uses (`index.json` in [MealKit-Releases](https://github.com/MealKit-Engine/MealKit-Releases), format 1), so a new release needs no change here. `public/index.json` is a copy for visitors without JavaScript or when the index can't be reached; refresh it now and then.
+
+Links to `/#os=linux` and the old site's other `#` links lead to the download page.
+
+## Publishing
+
+`.github/workflows/site.yml` builds pull requests, and builds and publishes every push to `main`. The repository's Pages source has to be "GitHub Actions".

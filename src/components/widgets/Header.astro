@@ -1,0 +1,57 @@
+---
+import { Icon } from 'astro-icon/components';
+import { languages, text } from '~/i18n.js';
+import { docs, download, home, links } from '~/data.js';
+
+const { lang, page } = Astro.props;
+const t = text[lang];
+const items = [[t.nav.download, download(lang)], [t.nav.docs, docs(lang)], [t.nav.modules, links.modules]];
+const tool = 'grid size-10 place-items-center rounded-lg text-muted hover:bg-sunken hover:text-fg';
+---
+
+<header class="sticky top-0 z-40 border-b border-transparent transition-colors data-[stuck]:border-line data-[stuck]:bg-bg has-[[data-open]]:bg-bg" id="top">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 md:px-6">
+    <a href={home(lang)} class="flex items-center gap-2.5 text-xl font-semibold"><img src="/assets/logo.svg" alt="" width="40" height="40" class="size-8" /> MealKit</a>
+    <div class="flex items-center gap-1">
+      <nav id="menu" aria-label={t.menu} class="absolute inset-x-0 top-full hidden border-b border-line bg-bg px-4 pb-4 data-[open]:block md:static md:mr-4 md:block md:border-0 md:bg-transparent md:p-0">
+        <ul class="flex flex-col md:flex-row md:gap-8">
+          {items.map(([label, href]) => <li><a href={href} class="block py-2.5 font-semibold underline-offset-4 hover:underline md:py-0 aria-[current]:text-link" aria-current={page && href === home(lang) + page ? 'page' : undefined}>{label}</a></li>)}
+        </ul>
+      </nav>
+      <details id="languages" class="relative">
+        <summary aria-label={t.language} title={t.language} class={tool + ' list-none [&::-webkit-details-marker]:hidden [[open]>&]:bg-sunken [[open]>&]:text-fg'}><Icon name="tabler:language" class="size-5" /></summary>
+        <ul class="absolute top-full right-0 mt-2 min-w-40 rounded-lg border border-line bg-surface p-1 shadow-lg shadow-black/40">
+          {Object.entries(languages).map(([id, name]) => <li><a href={home(id) + page} lang={id} hreflang={id} data-lang={id} aria-current={id === lang ? 'true' : undefined} class="flex items-center justify-between gap-4 rounded-md px-3 py-2 text-sm text-muted hover:bg-[#31363c] hover:text-fg aria-[current]:font-semibold aria-[current]:text-fg">{name}{id === lang && <Icon name="tabler:check" class="size-4 text-link" />}</a></li>)}
+        </ul>
+      </details>
+      <a href={links.github} aria-label="GitHub" title="GitHub" class={tool}><Icon name="tabler:brand-github" class="size-5" /></a>
+      <button id="menu-button" type="button" aria-label={t.menu} aria-expanded="false" aria-controls="menu" class={tool + ' md:hidden'}><Icon name="tabler:menu-2" class="size-5" /></button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const button = document.getElementById('menu-button');
+  const menu = document.getElementById('menu');
+  const languages = document.getElementById('languages');
+  const open = (on) => { menu.toggleAttribute('data-open', on); button.setAttribute('aria-expanded', String(on)); };
+
+  // The choice is kept, and the page's #part (such as #os=linux) goes along
+  for (const link of languages.querySelectorAll('[data-lang]')) link.addEventListener('click', () => {
+    try { localStorage.setItem('mk-lang', link.dataset.lang); } catch {}
+    link.hash = location.hash;
+  });
+  button.addEventListener('click', () => open(!menu.hasAttribute('data-open')));
+  languages.addEventListener('toggle', () => { if (languages.open) open(false); });
+  addEventListener('click', (e) => { if (!languages.contains(e.target)) languages.open = false; });
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (languages.open) { languages.open = false; languages.querySelector('summary').focus(); }
+    if (menu.hasAttribute('data-open')) { open(false); button.focus(); }
+  });
+
+  const top = document.getElementById('top');
+  const stick = () => top.toggleAttribute('data-stuck', scrollY > 8);
+  addEventListener('scroll', stick, { passive: true });
+  stick();
+</script>

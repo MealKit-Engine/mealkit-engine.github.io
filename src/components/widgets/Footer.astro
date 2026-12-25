@@ -1,0 +1,14 @@
+---
+import { text } from '~/i18n.js';
+import { links } from '~/data.js';
+
+// Only what the header does not have
+const t = text[Astro.props.lang].footer;
+const items = [[t.releases, links.releases], [t.forum, links.discussions], [t.bug, links.issues], [t.contribute, links.contribute], [t.security, links.security], [t.license, links.license]];
+---
+
+<footer class="border-t border-line text-sm text-muted">
+  <nav aria-label={t.label} class="mx-auto max-w-6xl px-4 py-8 md:px-6">
+    <ul class="grid grid-cols-2 gap-x-6 gap-y-1 sm:flex sm:flex-wrap sm:justify-center sm:gap-x-8">{items.map(([label, href]) => <li><a href={href} class="inline-block py-1.5 underline-offset-4 hover:text-fg hover:underline">{label}</a></li>)}</ul>
+  </nav>
+</footer>

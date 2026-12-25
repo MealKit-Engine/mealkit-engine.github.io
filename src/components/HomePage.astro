@@ -1,0 +1,17 @@
+---
+import Layout from '~/layouts/Layout.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import { text } from '~/i18n.js';
+
+const { lang } = Astro.props;
+---
+
+<Layout lang={lang} title={text[lang].title} description={text[lang].description}>
+  <script is:inline slot="head">
+    // This address used to be the download page: keep its old links working
+    if (/^#(os=|manager$|editor$|tools$|install$)/.test(location.hash)) location.replace('download/' + location.hash);
+    // First visit from a Korean browser: open the Korean page. The language link saves the visitor's own choice.
+    else try { if (location.pathname === '/' && (localStorage.getItem('mk-lang') || navigator.language).startsWith('ko')) location.replace('/ko/'); } catch {}
+  </script>
+  <Hero lang={lang} />
+</Layout>
