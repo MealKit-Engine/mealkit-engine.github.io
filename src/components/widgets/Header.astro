@@ -1,11 +1,11 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { languages, text } from '~/i18n.js';
-import { docs, download, home, links } from '~/data.js';
+import { docs, download, home, links, modules } from '~/data.js';
 
 const { lang, page } = Astro.props;
 const t = text[lang];
-const items = [[t.nav.download, download(lang)], [t.nav.docs, docs(lang)], [t.nav.modules, links.modules]];
+const items = [[t.nav.download, download(lang)], [t.nav.docs, docs(lang)], [t.nav.modules, modules(lang)]];
 const tool = 'grid size-10 place-items-center rounded-lg text-muted hover:bg-sunken hover:text-fg';
 ---
 

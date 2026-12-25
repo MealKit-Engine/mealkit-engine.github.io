@@ -11,7 +11,7 @@ export const text = {
     learn: {
       title: 'Learn more about MealKit', description: 'What MealKit can do, what its tools look like, and how to begin.',
       lead: 'How fast it runs, and the tools you build with.', tutorial: 'Read the tutorial',
-      facts: [['2.8 ms', 'per frame on integrated graphics'], ['8 bytes', 'of input per player, per tick'], ['Under 10 MB', 'for a whole sample game on Linux'], ['24 modules', 'each in its own repository']],
+      facts: [['2.8 ms', 'per frame on integrated graphics'], ['8 bytes', 'of input per player, per tick'], ['Under 10 MB', 'for a whole sample game on Linux'], ['22 engine modules', 'each in its own repository']],
       how: 'Frame time measured on an Intel Core Ultra 5 125U at 1280×720 on Linux, with 2,003 moving boxes.',
     },
     viewer: { h2: 'Look inside', tabs: { edit: 'Edit', scenes: 'Scenes', ui: 'Game UI', sound: 'Sound', fx: 'Effects' },
@@ -38,7 +38,7 @@ export const text = {
     learn: {
       title: 'MealKit 더 알아보기', description: 'MealKit으로 할 수 있는 일과 도구의 모습, 시작하는 방법.',
       lead: '얼마나 빠른지, 어떤 도구로 만드는지 살펴보세요.', tutorial: '튜토리얼 읽기',
-      facts: [['2.8 ms', '내장 그래픽에서 한 프레임'], ['8바이트', '플레이어당 틱마다 보내는 입력'], ['10MB 미만', 'Linux용 샘플 게임 전체 크기'], ['모듈 24개', '각각의 저장소로 분리']],
+      facts: [['2.8 ms', '내장 그래픽에서 한 프레임'], ['8바이트', '플레이어당 틱마다 보내는 입력'], ['10MB 미만', 'Linux용 샘플 게임 전체 크기'], ['엔진 모듈 22개', '각각의 저장소로 분리']],
       how: '프레임 시간은 Intel Core Ultra 5 125U, 1280×720, Linux에서 움직이는 상자 2,003개로 측정했습니다.',
     },
     viewer: { h2: '둘러보기', tabs: { edit: '편집', scenes: '장면', ui: '게임 UI', sound: '사운드', fx: '이펙트' },

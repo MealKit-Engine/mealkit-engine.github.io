@@ -5,9 +5,9 @@ export const docs = (lang, page = '') => `https://mealkit.readthedocs.io/${lang}
 export const home = (lang) => (lang === 'ko' ? '/ko/' : '/');
 export const download = (lang) => home(lang) + 'download/';
 export const learn = (lang) => home(lang) + 'learn/';
+export const modules = (lang) => 'https://mealkit-engine.github.io/MealKit-Modules/?lang=' + lang;
 export const links = {
   github: GH,
-  modules: 'https://mealkit-engine.github.io/MealKit-Modules/',
   discussions: GH + '/discussions',
   issues: GH + '/issues',
   releases: GH + '/releases',
