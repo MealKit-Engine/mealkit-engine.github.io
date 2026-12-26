@@ -26,7 +26,7 @@ The frame time on the Learn more page was measured with the sandbox sample (Linu
 
 ## Download page
 
-`src/scripts/download.js` reads the release index that MealKit Manager uses (`index.json` in [MealKit-Releases](https://github.com/MealKit-Engine/MealKit-Releases), format 1), so a new release needs no change here. `public/index.json` is a copy for visitors without JavaScript or when the index can't be reached; refresh it now and then.
+`src/scripts/download.js` reads the release index that MkManager uses (`index.json` in [MealKit-Releases](https://github.com/MealKit-Engine/MealKit-Releases), format 1), so a new release needs no change here. `public/index.json` is a copy for visitors without JavaScript or when the index can't be reached; refresh it now and then.
 
 Links to `/#os=linux` and the old site's other `#` links lead to the download page.
 

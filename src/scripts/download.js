@@ -1,4 +1,4 @@
-// Shows the visitor's system and the newest MealKit Manager from the release index (MealKit tools/release_index.ps1, format 1).
+// Shows the visitor's system and the newest MkManager from the release index (MealKit tools/release_index.ps1, format 1).
 const INDEX = 'https://raw.githubusercontent.com/MealKit-Engine/MealKit-Releases/main/index.json';
 const root = document.getElementById('manager');
 const systems = [...root.querySelectorAll('[data-os]')];
