@@ -3,13 +3,13 @@ export const languages = { en: 'English', ko: '한국어' };
 
 export const text = {
   en: {
-    title: 'MealKit: a fast 3D multiplayer game engine',
+    title: 'MealKit Engine: a fast 3D multiplayer game engine',
     description: 'A free, open source C++ engine and editor for 3D multiplayer games. Runs well on integrated graphics.',
     skip: 'Skip to content', menu: 'Menu', language: 'Language',
     nav: { learn: 'Learn more', download: 'Download', docs: 'Docs', modules: 'Modules' },
-    hero: { h1: ['Fast 3D multiplayer,', 'no gaming PC needed'], lead: ['MealKit', ' is a free C++ engine and editor for games where everyone shares the same match.'], note: 'Open source, in beta for Windows and Linux', alt: 'Players running through an arena full of colored boxes' },
+    hero: { h1: ['Fast 3D multiplayer,', 'no gaming PC needed'], lead: ['MealKit Engine', ' is a free C++ engine and editor for games where everyone shares the same match.'], note: 'Open source, in beta for Windows and Linux', alt: 'Players running through an arena full of colored boxes' },
     learn: {
-      title: 'Learn more about MealKit', description: 'What MealKit can do, what its tools look like, and how to begin.',
+      title: 'Learn more about MealKit Engine', description: 'What MealKit Engine can do, what its tools look like, and how to begin.',
       lead: 'How fast it runs, and the tools you build with.', tutorial: 'Read the tutorial',
       facts: [['2.8 ms', 'per frame on integrated graphics'], ['8 bytes', 'of input per player, per tick'], ['Under 10 MB', 'for a whole sample game on Linux'], ['22 engine modules', 'each in its own repository']],
       how: 'Frame time measured on an Intel Core Ultra 5 125U at 1280×720 on Linux, with 2,003 moving boxes.',
@@ -20,7 +20,7 @@ export const text = {
     dl: {
       title: 'Download MkManager', description: 'Download MkManager for Windows and Linux. It installs the engine, the editor and the tools. Free, MIT.',
       lead: 'One app installs the engine, the editor and every tool.', pick: 'Operating system', get: 'Download for', copy: 'Copy the SHA-256', copied: 'Copied', how: 'How to install',
-      mac: 'There is no macOS build yet. You can build MealKit from source.', phone: 'MkManager runs on a Windows or Linux computer, not on a phone or tablet.',
+      mac: 'There is no macOS build yet. You can build MealKit Engine from source.', phone: 'MkManager runs on a Windows or Linux computer, not on a phone or tablet.',
       steps: {
         windows: ['Unzip the file and run <code>MkManager.exe</code> (<code>MealKitManager.exe</code> before version 0.8).', 'In <b>Settings › Engines</b>, install an engine.', 'Create or open a project.'],
         linux: ['Unzip the file and run <code>./MkManager</code> (<code>./MealKitManager</code> before version 0.8) from a terminal.', 'In <b>Settings › Engines</b>, install an engine.', 'Create or open a project.'],
@@ -30,13 +30,13 @@ export const text = {
     missing: { h1: 'Page not found', p: 'This page has moved or never existed.', button: 'Go to the home page' },
   },
   ko: {
-    title: 'MealKit: 빠른 3D 멀티플레이 게임 엔진',
+    title: 'MealKit Engine: 빠른 3D 멀티플레이 게임 엔진',
     description: '3D 멀티플레이 게임을 위한 무료 오픈 소스 C++ 엔진과 에디터. 내장 그래픽에서도 잘 돌아갑니다.',
     skip: '본문으로 건너뛰기', menu: '메뉴', language: '언어',
     nav: { learn: '자세히 보기', download: '다운로드', docs: '문서', modules: '모듈' },
-    hero: { h1: ['게이밍 PC 없이도', '빠른 3D 멀티플레이'], lead: ['MealKit', '은 모두가 같은 매치를 함께하는 게임을 위한 무료 C++ 엔진과 에디터입니다.'], note: '오픈 소스, Windows와 Linux용 베타', alt: '색색의 상자로 가득한 경기장을 달리는 플레이어들' },
+    hero: { h1: ['게이밍 PC 없이도', '빠른 3D 멀티플레이'], lead: ['MealKit Engine', '은 모두가 같은 매치를 함께하는 게임을 위한 무료 C++ 엔진과 에디터입니다.'], note: '오픈 소스, Windows와 Linux용 베타', alt: '색색의 상자로 가득한 경기장을 달리는 플레이어들' },
     learn: {
-      title: 'MealKit 더 알아보기', description: 'MealKit으로 할 수 있는 일과 도구의 모습, 시작하는 방법.',
+      title: 'MealKit Engine 더 알아보기', description: 'MealKit Engine으로 할 수 있는 일과 도구의 모습, 시작하는 방법.',
       lead: '얼마나 빠른지, 어떤 도구로 만드는지 살펴보세요.', tutorial: '튜토리얼 읽기',
       facts: [['2.8 ms', '내장 그래픽에서 한 프레임'], ['8바이트', '플레이어당 틱마다 보내는 입력'], ['10MB 미만', 'Linux용 샘플 게임 전체 크기'], ['엔진 모듈 22개', '각각의 저장소로 분리']],
       how: '프레임 시간은 Intel Core Ultra 5 125U, 1280×720, Linux에서 움직이는 상자 2,003개로 측정했습니다.',

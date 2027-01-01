@@ -1,4 +1,4 @@
-# MealKit site
+# MealKit Engine site
 
 The source of [mealkit-engine.github.io](https://mealkit-engine.github.io/): a static site made with [Astro](https://astro.build/) and Tailwind CSS, in English (`/`) and Korean (`/ko/`).
 
