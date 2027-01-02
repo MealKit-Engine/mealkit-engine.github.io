@@ -1,0 +1,8 @@
+---
+import HomePage from '~/components/HomePage.astro';
+import { otherLanguages } from '~/data.js';
+
+export const getStaticPaths = otherLanguages;
+---
+
+<HomePage lang={Astro.params.lang} />

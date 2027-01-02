@@ -1,13 +1,14 @@
 ---
 import '~/styles/base.css';
-import { text } from '~/i18n.js';
+import { languages, text } from '~/i18n.js';
+import { home } from '~/data.js';
 import Backdrop from '~/components/common/Backdrop.astro';
 import Header from '~/components/widgets/Header.astro';
 import Footer from '~/components/widgets/Footer.astro';
 
 const { lang = 'en', title, description, page = '' } = Astro.props;
 const t = text[lang];
-const url = (l) => new URL((l === 'ko' ? '/ko/' : '/') + page, Astro.site).href;
+const url = (l) => new URL(home(l) + page, Astro.site).href;
 ---
 
 <!doctype html>
@@ -18,8 +19,8 @@ const url = (l) => new URL((l === 'ko' ? '/ko/' : '/') + page, Astro.site).href;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url(lang)} />
-    <link rel="alternate" hreflang="en" href={url('en')} />
-    <link rel="alternate" hreflang="ko" href={url('ko')} />
+    {Object.keys(languages).map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={url('en')} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="MealKit Engine" />
     <meta property="og:title" content={title} />

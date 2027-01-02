@@ -1,0 +1,8 @@
+---
+import DownloadPage from '~/components/DownloadPage.astro';
+import { otherLanguages } from '~/data.js';
+
+export const getStaticPaths = otherLanguages;
+---
+
+<DownloadPage lang={Astro.params.lang} />

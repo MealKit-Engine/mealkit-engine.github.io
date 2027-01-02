@@ -1,22 +1,55 @@
 {
+  "signature": "EwumxWP6jh27L8IIPOR90LDC/kBrb2J471ngbYR1lOVhChqpJrIlRDqWXiT/kdYl2VP52kch89kz2kf2yxN5dYc7WTW9leeY9+YwpnyDIF08EsleLymATzCLzLCfxrbykzdebntb20RNtpEjBEDKdDnyr/a7nkJ2/UhjtCv0qA9icM7kU++PYIGCD9Ko6dolIIOQNGTMcH3skyJKOyai46BGLRbYrYfZm9KDmnYLhFcyfW84bLGP4WiU8PyBauSKBP1MnL4oGqvhE8N5Qi35cvMRkKHEaDkhyBgFzAdDWiGHueU4zm0z6S4G/9MFVQdPP+1AtYewcTFSgMIFwOJOphTwVbNDyugt35CDMOcPHIoeeanrM84Mv/ZruPHV8GKr2cQT39iV70GCzMQMYTSU9egdLV+ykjUGjmSKFPJYF1XMECJW8xhbRSPUOVmdi0P33c1fZAMat9luvUaegkHBCII1jDhHaENmbeVGdMUeyKtzNeqV53Qb+AK4vo2RBtZt",
   "format": 1,
   "manager": [
     {
-      "version": "0.6.2",
+      "version": "0.13.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-manager-0.6.2-linux-x64.zip",
-      "size": 6056472,
-      "sha256": "526f34e64ddd6f4bf0882bc08a9b6d95928f0df429eb9017bc9a2a93b4289eb0"
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mkmanager-0.13.0-linux-x64.zip",
+      "size": 6340615,
+      "sha256": "be83b6cdd019044a137b728b4327ef7d5f9e2af218422b72c719f030e74cc566",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md"
     },
     {
-      "version": "0.6.2",
+      "version": "0.13.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-manager-0.6.2-windows-x64.zip",
-      "size": 5511360,
-      "sha256": "697db30fdbff77a43120c586c4b5cdaea94702608d2d24e143afbac46f079223"
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mkmanager-0.13.0-windows-x64.zip",
+      "size": 5749069,
+      "sha256": "1e9b1fd74ec2124ee7d7a0156e3f78cde954ef7a741ac9317451d755070ebac3",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md"
     }
   ],
   "engines": [
+    {
+      "version": "0.9.72",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-engine-0.9.72-linux-x64.zip",
+      "size": 96015774,
+      "sha256": "3be259a743b3771e23604eac48d791ff8eb6e8d7790d128ab74ea74f8ece8ec5",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md"
+    },
+    {
+      "version": "0.9.72",
+      "platform": "windows-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-engine-0.9.72-windows-x64.zip",
+      "size": 54074333,
+      "sha256": "24eb814ae0d18d19992471ed628f2c83eac17ae58bbc03197922a01468f24407",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md"
+    },
+    {
+      "version": "0.9.63",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.63/mealkit-engine-0.9.63-linux-x64.zip",
+      "size": 91469904,
+      "sha256": "a26b80df8bdd30236337e334724ab76169010d4dfcbeec08e35d5b85a5fed5f1"
+    },
+    {
+      "version": "0.9.63",
+      "platform": "windows-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.63/mealkit-engine-0.9.63-windows-x64.zip",
+      "size": 52688041,
+      "sha256": "dea201173e50fc05a92ad61eebcaafd42e38c4e3543ce0e32ce909a11f916916"
+    },
     {
       "version": "0.9.54",
       "platform": "linux-x64",
@@ -118,23 +151,42 @@
   ],
   "tools": [
     {
-      "version": "0.5.2",
+      "version": "0.5.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkAudio-0.5.2-linux-x64.zip",
-      "size": 6067623,
-      "sha256": "334be6b941c39e03747aadc883fe33c47f659468f2d830587d54f6e33046297b",
-      "name": "MkAudio",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MealKit-MCP-0.5.0-linux-x64.zip",
+      "size": 342823,
+      "sha256": "d975ad5c927e19ec3780295da900db6cc1fa3d12e4950804ebec721f12a1e670",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
+      "name": "MealKit-MCP",
       "protocol": 1,
       "engines": [
         "0.9"
-      ]
+      ],
+      "summary": "Lets AI agents read, run, check and change your project (needs Node.js 18 or newer)",
+      "icon": "ai"
     },
     {
-      "version": "0.5.2",
+      "version": "0.5.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkAudio-0.5.2-windows-x64.zip",
-      "size": 5525042,
-      "sha256": "b46e46810cf6d431db8c92a697d2dab8d0782e7b1847211efd385f2603de9ac6",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MealKit-MCP-0.5.0-windows-x64.zip",
+      "size": 342977,
+      "sha256": "1193d3747c7287deeeed475cf65d214629505e621a19238f214bb8c91f83aacc",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
+      "name": "MealKit-MCP",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ],
+      "summary": "Lets AI agents read, run, check and change your project (needs Node.js 18 or newer)",
+      "icon": "ai"
+    },
+    {
+      "version": "0.22.0",
+      "platform": "linux-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkAudio-0.22.0-linux-x64.zip",
+      "size": 8188352,
+      "sha256": "79aac9cae8c5ae5f75a94dde425d674a3fa5cb44cccb8cc580294da4e014b20c",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkAudio",
       "protocol": 1,
       "engines": [
@@ -142,11 +194,25 @@
       ]
     },
     {
-      "version": "0.1.1",
+      "version": "0.22.0",
+      "platform": "windows-x64",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkAudio-0.22.0-windows-x64.zip",
+      "size": 7188171,
+      "sha256": "a79afee45f079f498a2dbcc3c330056ce022e09554857a45821375f9fb9b0983",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
+      "name": "MkAudio",
+      "protocol": 1,
+      "engines": [
+        "0.9"
+      ]
+    },
+    {
+      "version": "0.10.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkFx-0.1.1-linux-x64.zip",
-      "size": 5680740,
-      "sha256": "b931007a1c559261576aa4d681b4f1ec810c987d25d93091a9ca71abd116981c",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkFx-0.10.0-linux-x64.zip",
+      "size": 8183206,
+      "sha256": "a23f55fb62d6de623f707188f52ceed0bdfeefa0c193a096f5795530ed8cb707",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkFx",
       "protocol": 1,
       "engines": [
@@ -156,11 +222,12 @@
       "icon": "effects"
     },
     {
-      "version": "0.1.1",
+      "version": "0.10.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkFx-0.1.1-windows-x64.zip",
-      "size": 5252083,
-      "sha256": "9744e1c8ee43603d0c271bcd7d94a390de0eb0a50b01c62fe0b942f2ca3422f8",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkFx-0.10.0-windows-x64.zip",
+      "size": 7026330,
+      "sha256": "1f5a0b6dfaa5b0da06ff2020a3690a9eb4e6a3215cbf8c3cdc33e7000a98c915",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkFx",
       "protocol": 1,
       "engines": [
@@ -170,11 +237,12 @@
       "icon": "effects"
     },
     {
-      "version": "0.2.1",
+      "version": "0.9.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkQA-0.2.1-linux-x64.zip",
-      "size": 5708956,
-      "sha256": "5514b7d5cdfd7fca72152eb00a97dc05c0893f6d2acf85ff7da39939eabae1e0",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkQA-0.9.0-linux-x64.zip",
+      "size": 6268875,
+      "sha256": "dc82db53ef23fb684ec4f474e1ffa46cff8375e4b60c469f24fa329396722e57",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkQA",
       "protocol": 1,
       "engines": [
@@ -182,11 +250,12 @@
       ]
     },
     {
-      "version": "0.2.1",
+      "version": "0.9.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkQA-0.2.1-windows-x64.zip",
-      "size": 5233813,
-      "sha256": "09b9b1307cc8e2099af206e123e18894425998ec42ba14add84d266e00404150",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkQA-0.9.0-windows-x64.zip",
+      "size": 5726599,
+      "sha256": "82060e9cfcf911227d3076070b54f223aa0bfca61c496ae0aa572b635cf263b3",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkQA",
       "protocol": 1,
       "engines": [
@@ -194,11 +263,12 @@
       ]
     },
     {
-      "version": "0.18.0",
+      "version": "0.30.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkRender-0.18.0-linux-x64.zip",
-      "size": 7237810,
-      "sha256": "f456d8c82fd364f34e9d74b90fed7c09214f6a90b00d0bceca6b0a1c3dd66d74",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkRender-0.30.0-linux-x64.zip",
+      "size": 8040354,
+      "sha256": "04e5620caaf971e7c3562789a4e776834cd1af8423b47e647b2e341ceba1dad3",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkRender",
       "protocol": 1,
       "engines": [
@@ -206,11 +276,12 @@
       ]
     },
     {
-      "version": "0.18.0",
+      "version": "0.30.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkRender-0.18.0-windows-x64.zip",
-      "size": 6442837,
-      "sha256": "626c003e23b52d0090ea6edf243fb083ce08916055be278472fb25b792e60f49",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkRender-0.30.0-windows-x64.zip",
+      "size": 7091368,
+      "sha256": "25a206d2113c53e8a07a0f26cbfb709e9b3ca88423f68b2b54d522a746331c70",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkRender",
       "protocol": 1,
       "engines": [
@@ -218,11 +289,12 @@
       ]
     },
     {
-      "version": "0.21.2",
+      "version": "0.33.0",
       "platform": "linux-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkUI-0.21.2-linux-x64.zip",
-      "size": 6081758,
-      "sha256": "ca6dd40287238241b38e3746d61d2fad02adccfcd1f1e96d4dd9ebb1995fbe6f",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkUI-0.33.0-linux-x64.zip",
+      "size": 7409149,
+      "sha256": "cf287506c30645be4eacf4fd1ce203831dce66b3e60ee16c80184b0a07a86cc1",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkUI",
       "protocol": 1,
       "engines": [
@@ -230,16 +302,285 @@
       ]
     },
     {
-      "version": "0.21.2",
+      "version": "0.33.0",
       "platform": "windows-x64",
-      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.54/mealkit-tool-MkUI-0.21.2-windows-x64.zip",
-      "size": 5560055,
-      "sha256": "bb362bcbb17d4b9d9ef88746a8d595fad0d3a2d6e9f9e337f2623c21399ce1ee",
+      "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/mealkit-tool-MkUI-0.33.0-windows-x64.zip",
+      "size": 6657847,
+      "sha256": "f8d9c6558e4c8972ea1e9b2f3f940ed383e69958aeb10fef63145d4c9c48e888",
+      "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.72/release-notes.md",
       "name": "MkUI",
       "protocol": 1,
       "engines": [
         "0.9"
       ]
     }
-  ]
+  ],
+  "preview": {
+    "manager": [
+      {
+        "version": "0.18.2",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mkmanager-0.18.2-linux-x64.zip",
+        "size": 6587005,
+        "sha256": "93a6eb7e6227d9d4b0149bb7f90f075a097ad79c4a1da68b3857bd4aa2e3c797",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md"
+      },
+      {
+        "version": "0.18.2",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mkmanager-0.18.2-windows-x64.zip",
+        "size": 5971958,
+        "sha256": "fef44542e1aaf7e8a144fbbfe9b9beaf4652f14cabbf6c0423c327d5e55d454d",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md"
+      }
+    ],
+    "engines": [
+      {
+        "version": "0.9.115",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-engine-0.9.115-linux-x64.zip",
+        "size": 185286965,
+        "sha256": "094b9a674cab3734bfed35e5d062a71ad8ef8337fbfd8e7f0e1b44a3eb3ed000",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md"
+      },
+      {
+        "version": "0.9.115",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-engine-0.9.115-windows-x64.zip",
+        "size": 286925186,
+        "sha256": "35e208721700f9c6e5dcf30368c965cfa3d9e78abfd27d46d1532d32b124f9a2",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md"
+      },
+      {
+        "version": "0.9.101",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.101/mealkit-engine-0.9.101-linux-x64.zip",
+        "size": 182953975,
+        "sha256": "755ef9bf197ed9b3595c8756d64ae299d1e1f8df6ace4ce4af3dacd8c1f3889b",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.101/release-notes.md"
+      },
+      {
+        "version": "0.9.101",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.101/mealkit-engine-0.9.101-windows-x64.zip",
+        "size": 284641672,
+        "sha256": "996c1e1a6e4b79373cf26ac49ab8b644fe71da0166872456c4b13ec14a6fc6c6",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.101/release-notes.md"
+      },
+      {
+        "version": "0.9.96",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.96/mealkit-engine-0.9.96-linux-x64.zip",
+        "size": 169675369,
+        "sha256": "e31b43f1992cbf1f513b1e0342a3486c9452ec2acd3b713617c08219af744ed8",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.96/release-notes.md"
+      },
+      {
+        "version": "0.9.96",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.96/mealkit-engine-0.9.96-windows-x64.zip",
+        "size": 274889559,
+        "sha256": "e56f0178759a640bcba4d91e41e24febf857f70b433bd9e9a8bbd628caac029e",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.96/release-notes.md"
+      },
+      {
+        "version": "0.9.74",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.74/mealkit-engine-0.9.74-linux-x64.zip",
+        "size": 98753213,
+        "sha256": "27e805c85639d6360cffb27a4115e67fc35bc57948d708d1944c7c19b1ab927c",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.74/release-notes.md"
+      },
+      {
+        "version": "0.9.74",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.74/mealkit-engine-0.9.74-windows-x64.zip",
+        "size": 54989970,
+        "sha256": "8470e2745673b6ee3fde328b3232ba73663e55ecb688f89c9e3cede86516b89e",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.74/release-notes.md"
+      },
+      {
+        "version": "0.9.73",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.73/mealkit-engine-0.9.73-linux-x64.zip",
+        "size": 96015965,
+        "sha256": "94e2f9390bfc7300a414be1faf875938b1a07d62af8498a1f2ff3962df9810e9",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.73/release-notes.md"
+      },
+      {
+        "version": "0.9.73",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.73/mealkit-engine-0.9.73-windows-x64.zip",
+        "size": 54074524,
+        "sha256": "7ed538075ba6c75f747bcc3fa1077b74bcaf40e35013014fba2e71d10e2a1355",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.73/release-notes.md"
+      }
+    ],
+    "tools": [
+      {
+        "version": "0.6.0",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MealKit-MCP-0.6.0-linux-x64.zip",
+        "size": 399330,
+        "sha256": "208b9646292ae6e749ba05d1848a66bf86799fbc3f4f5d0e0d99530f415ba2b8",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MealKit-MCP",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ],
+        "summary": "Lets AI agents read, run, check and change your project (needs Node.js 18 or newer)",
+        "icon": "ai"
+      },
+      {
+        "version": "0.6.0",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MealKit-MCP-0.6.0-windows-x64.zip",
+        "size": 399503,
+        "sha256": "30751f11cc53fc5e8c48d5055f66aea4b51d548ad5e654ddb3307849509a2f08",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MealKit-MCP",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ],
+        "summary": "Lets AI agents read, run, check and change your project (needs Node.js 18 or newer)",
+        "icon": "ai"
+      },
+      {
+        "version": "0.30.1",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkAudio-0.30.1-linux-x64.zip",
+        "size": 8801186,
+        "sha256": "2d9446ec32e914542460c63fc35888c37360849ec7b49e1681d49695563b2d4f",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkAudio",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.30.1",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkAudio-0.30.1-windows-x64.zip",
+        "size": 7713096,
+        "sha256": "dbbd04f5ab54bfbe97f060408a99981c506ba9253b8a90e6da7fc564f14550e5",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkAudio",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.18.1",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkFx-0.18.1-linux-x64.zip",
+        "size": 8744661,
+        "sha256": "2bf2f488b3c328d33fe6005e664e9bc37fb2efe073bfc5724284bced6915add4",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkFx",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ],
+        "summary": "Particle effects (assets/effects/*.fx)",
+        "icon": "effects"
+      },
+      {
+        "version": "0.18.1",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkFx-0.18.1-windows-x64.zip",
+        "size": 7503070,
+        "sha256": "79c0eabdbc24e8e33ebd07ab5eacc037e213dde5aa231e5333439eac29c8f7d6",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkFx",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ],
+        "summary": "Particle effects (assets/effects/*.fx)",
+        "icon": "effects"
+      },
+      {
+        "version": "0.18.2",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkQA-0.18.2-linux-x64.zip",
+        "size": 6855307,
+        "sha256": "7c2ea30d35aeeac9f49e5780425276d5dfc20919d6316fb1c236a042e94ac221",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkQA",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.18.2",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkQA-0.18.2-windows-x64.zip",
+        "size": 6209226,
+        "sha256": "74d58aeb22a14f14f7d238a8678f733e540cd79994b3db67d03f2e1005c4b84b",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkQA",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.70.1",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkRender-0.70.1-linux-x64.zip",
+        "size": 10324637,
+        "sha256": "f7d5e0fc89c1dbabd03116f300823a08dbf636c7c802bb67880e53ae2d391827",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkRender",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.70.1",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkRender-0.70.1-windows-x64.zip",
+        "size": 8833103,
+        "sha256": "a887e78ebceb3da1d21318455a5231df987380c72aa5981c4730ab6c968f1eb7",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkRender",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.45.3",
+        "platform": "linux-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkUI-0.45.3-linux-x64.zip",
+        "size": 8803789,
+        "sha256": "c4bd7105e5c7c971d72edd5ef62f09a37bff4f9c245ff47c0b9721321c3e65be",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkUI",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      },
+      {
+        "version": "0.45.3",
+        "platform": "windows-x64",
+        "url": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/mealkit-tool-MkUI-0.45.3-windows-x64.zip",
+        "size": 7686230,
+        "sha256": "4d50ad5602a957b36836634810f653d2fc7a932fa2946f9871add44c45b0fd78",
+        "notes": "https://github.com/MealKit-Engine/MealKit-Releases/releases/download/v0.9.115/release-notes.md",
+        "name": "MkUI",
+        "protocol": 1,
+        "engines": [
+          "0.9"
+        ]
+      }
+    ]
+  }
 }

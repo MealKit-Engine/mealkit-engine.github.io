@@ -10,8 +10,15 @@ const { lang } = Astro.props;
   <script is:inline slot="head">
     // This address used to be the download page: keep its old links working
     if (/^#(os=|manager$|editor$|tools$|install$)/.test(location.hash)) location.replace('download/' + location.hash);
-    // First visit from a Korean browser: open the Korean page. The language link saves the visitor's own choice.
-    else try { if (location.pathname === '/' && (localStorage.getItem('mk-lang') || navigator.language).startsWith('ko')) location.replace('/ko/'); } catch {}
+    // First visit: open the page in the browser's language. The language link saves the visitor's own choice.
+    else try {
+      if (location.pathname === '/') {
+        const wanted = localStorage.getItem('mk-lang') || navigator.language;
+        const page = /^zh\b/i.test(wanted) ? (/hant|tw|hk|mo/i.test(wanted) ? 'zh-Hant' : 'zh-Hans')
+          : /^pt\b/i.test(wanted) ? 'pt-BR' : ['ko', 'ja', 'es', 'fr', 'de'].find((l) => wanted.toLowerCase().startsWith(l));
+        if (page) location.replace('/' + page + '/');
+      }
+    } catch {}
   </script>
   <Hero lang={lang} />
 </Layout>

@@ -1,6 +1,6 @@
 # MealKit Engine site
 
-The source of [mealkit-engine.github.io](https://mealkit-engine.github.io/): a static site made with [Astro](https://astro.build/) and Tailwind CSS, in English (`/`) and Korean (`/ko/`).
+The source of [mealkit-engine.github.io](https://mealkit-engine.github.io/): a static site made with [Astro](https://astro.build/) and Tailwind CSS, in English (`/`), Korean, Japanese, Simplified and Traditional Chinese, Spanish, French, German and Brazilian Portuguese (`/ko/`, `/ja/`, `/zh-Hans/` and so on). The texts of the last seven are machine translated and not yet checked by native speakers.
 
 ## Work on it
 
@@ -18,9 +18,11 @@ On Linux with this folder on an NTFS drive, run `sh setup.sh` instead of `npm ci
 | `src/data.js` | Links |
 | `src/components/` | The pages (`HomePage`, `LearnPage`, `DownloadPage`); their sections are in `widgets/` |
 | `src/styles/base.css` | Colors and sizes. Everything is in rem, so `html { font-size }` scales the whole site |
-| `src/assets/images/` | Pictures from the engine's and the tools' `--capture`. Keep local paths and user names out of them |
+| `src/assets/images/` | Pictures from the engine's and the tools' `--capture`, taken from the samples (the co-op sample and MkRender's `samples/level`) with `lightingModel Toon` and `edgeOutline true` added to a copy of their `mealkit.project`. Keep local paths and user names out of them |
 
-A new language needs an entry in `languages` and `text` (`src/i18n.js`), its pages under `src/pages/<language>/`, and its place in `src/data.js`, `src/layouts/Layout.astro` and `astro.config.mjs`.
+A new language needs an entry in `languages` and `text` (`src/i18n.js`) and its place in `astro.config.mjs` and in the first-visit script of `src/components/HomePage.astro`; the pages under `src/pages/[lang]/` then cover it.
+
+macOS, browser, Android and iOS are labeled experimental on the home and download pages.
 
 The frame time on the Learn more page was measured with the sandbox sample (Linux, 2026-12-25). Measure it again with `sandbox --benchmark` after a large renderer or physics change.
 
