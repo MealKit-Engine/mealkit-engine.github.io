@@ -7,7 +7,7 @@ export default defineConfig({
   site: 'https://mealkit-engine.github.io',
   output: 'static',
   integrations: [icon()],
-  i18n: { locales: ['en', 'ko'], defaultLocale: 'en' },
+  i18n: { locales: ['en', 'ko', 'ja', 'zh-Hans', 'zh-Hant', 'es', 'fr', 'de', 'pt-BR'], defaultLocale: 'en' },
   devToolbar: { enabled: false },
   vite: {
     resolve: { alias: { '~': fileURLToPath(new URL('./src', import.meta.url)) } },

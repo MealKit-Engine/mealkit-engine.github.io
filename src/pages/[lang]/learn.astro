@@ -1,0 +1,8 @@
+---
+import LearnPage from '~/components/LearnPage.astro';
+import { otherLanguages } from '~/data.js';
+
+export const getStaticPaths = otherLanguages;
+---
+
+<LearnPage lang={Astro.params.lang} />

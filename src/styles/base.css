@@ -13,6 +13,11 @@
   body { background: var(--color-bg); color: var(--color-fg); line-height: 1.5; }
   h1, h2, h3 { text-wrap: balance; letter-spacing: -.02em; line-height: 1.15; }
   :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+  /* Chinese and Japanese get their own system fonts: the same character is drawn differently in each */
+  :lang(ja) { --font-sans: 'Pretendard Variable', 'Hiragino Sans', 'Yu Gothic UI', 'Noto Sans CJK JP', 'Noto Sans JP', sans-serif; font-family: var(--font-sans); }
+  :lang(zh-Hans) { --font-sans: 'Pretendard Variable', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif; font-family: var(--font-sans); }
+  :lang(zh-Hant) { --font-sans: 'Pretendard Variable', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Noto Sans TC', sans-serif; font-family: var(--font-sans); }
+  :lang(de) { hyphens: auto; }
   :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 3px; }
   button, summary { cursor: pointer; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
